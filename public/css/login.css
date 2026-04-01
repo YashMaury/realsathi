@@ -1,0 +1,93 @@
+body {
+    background: linear-gradient(135deg, #4f46e5, #9333ea, #06b6d4);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    min-height: 100vh;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.login-card {
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    padding: 40px;
+    color: #fff;
+}
+
+.form-select {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px 15px;
+}
+
+.form-select::placeholder {
+    color: #eee;
+}
+
+.form-select:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: none;
+    color: #000;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px 15px;
+}
+
+.form-control::placeholder {
+    color: #eee;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: none;
+    color: #fff;
+}
+
+.btn-modern {
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    border: none;
+    border-radius: 12px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.login-title {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.form-check-label,
+.small a {
+    color: #f1f1f1;
+}
+
+.small a:hover {
+    text-decoration: underline;
+}
